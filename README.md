@@ -13,7 +13,7 @@
 
 It also answers strategy and coaching questions from its playbooks: *"What should I ask on an exec demo?"*, *"How do I handle a best-and-final push?"*, *"Give me every question for a pricing call."*
 
-**▶ [Take the interactive product tour]([https://YOUR-NETLIFY-SITE.netlify.app](https://6b22c98a156566e459e75d2b--steady-dango-2aaea6.netlify.app/#home)** · **[Slides (PDF)](docs/deck.pdf)** · **[Sample package](examples/sample-package.md)**
+**▶ [Take the interactive product tour](https://6b22c98a156566e459e75d2b--steady-dango-2aaea6.netlify.app/#home)** · **[Slides (PDF)](docs/deck.pdf)** · **[Sample package](examples/sample-package.md)**
 
 ---
 
